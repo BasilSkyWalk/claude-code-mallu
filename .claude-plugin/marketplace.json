@@ -1,0 +1,13 @@
+{
+  "name": "adipoli-mode",
+  "owner": {
+    "name": "Basil Joy"
+  },
+  "plugins": [
+    {
+      "name": "adipoli",
+      "source": "./",
+      "description": "Manglish spinner words for Claude Code. Thakarkkunnu…"
+    }
+  ]
+}
